@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+}
+.card-container {
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 7px;
+  grid-template-rows: 80px 250px 80px;
+  width: 100%;
+  max-width: 1000px;
+  padding: 10rem 15px;
+}
+.card {
+  border: 2px solid rgb(32, 35, 187);
+
+  /* background-color: aqua; */
+  /* border-radius: 15px; */
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+.header {
+  grid-column: 1/4;
+  grid-row: 1/2;
+  background-color: #5cc7f1;
+  border: 2px solid #5cc7f1;
+}
+.Menu {
+  grid-column: 1/2;
+  grid-row: 2/3;
+  background-color: #e97edb;
+  border: 2px solid #e97edb;
+}
+
+.content {
+  grid-column: 2/3;
+  grid-row: 2/3;
+  background-color: #81e9b9;
+  border: 2px solid #81e9b9;
+}
+.Ads {
+  grid-column: 3/4;
+  grid-row: 2/3;
+  background-color: #dfbb58;
+  border: 2px solid #dfbb58;
+}
+.footer {
+  grid-column: 1/4;
+  grid-row: 3/4;
+  background-color: #5cc7f1;
+  border: 2px solid #5cc7f1;
+}
